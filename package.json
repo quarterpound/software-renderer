@@ -1,0 +1,11 @@
+{
+  "name": "software-renderer",
+  "scripts": {
+    "watch": "esbuild src/index.ts --bundle --outfile=dist/index.js --watch",
+    "dev": "serve -s ."
+  },
+  "dependencies": {
+    "esbuild": "^0.27.3",
+    "serve": "^14.2.5"
+  }
+}
