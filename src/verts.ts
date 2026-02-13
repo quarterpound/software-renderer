@@ -20,9 +20,9 @@ export function rotateVec3ByXAxis({ x, y, z }: Vec3, angle: number): Vec3 {
   const sin = Math.sin(angle);
 
   return {
-    x,                            // unchanged
-    y:  cos * y - sin * z,        // ← correct
-    z:  sin * y + cos * z         // ← correct
+    x,
+    y: cos * y - sin * z,
+    z: sin * y + cos * z
   };
 }
 
@@ -31,8 +31,8 @@ export function rotateVec3ByYAxis({ x, y, z }: Vec3, angle: number): Vec3 {
   const sin = Math.sin(angle);
 
   return {
-    x:  cos * x + sin * z,
-    y,                            // unchanged
+    x: cos * x + sin * z,
+    y,
     z: -sin * x + cos * z
   };
 }
@@ -44,7 +44,7 @@ export function rotateVec3ByZAxis({ x, y, z }: Vec3, angle: number): Vec3 {
   return {
     x: cos * x - sin * y,
     y: sin * x + cos * y,
-    z                             // unchanged
+    z 
   };
 }
 
